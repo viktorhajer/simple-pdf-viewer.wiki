@@ -1,4 +1,10 @@
-# How to Use
+# Install and How to Use
+
+## Install
+
+```
+npm install simple-pdf-viewer --save
+```
 
 *(see this project page for more detailed example)*
 
