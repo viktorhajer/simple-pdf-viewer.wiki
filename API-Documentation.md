@@ -1,5 +1,8 @@
 # API Documentation
 
+Detailed API documentatioin: 
+[TypeDoc](https://github.com/viktorhajer/simple-pdf-viewer/tree/master/docs/api)
+
 ### Input parameter
 
 | Signature        | Short Description | 
