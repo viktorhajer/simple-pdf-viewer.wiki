@@ -1,12 +1,12 @@
-# Install and How to Use
+# How to Use
 
-## Install
+*(see this project page for more detailed example)*
+
+### Install
 
 ```
 npm install simple-pdf-viewer --save
 ```
-
-*(see this project page for more detailed example)*
 
 Add ```SimplePdfViewerModule``` to your module's ```imports```
 
@@ -32,7 +32,7 @@ import { SimplePdfViewerModule } from 'simple-pdf-viewer';
 export class AppModule { }
 ```
 
-In your component HTML:
+### Component HTML
 
 ```html
 <section id="viewer">
@@ -57,7 +57,7 @@ In your component HTML:
 </p>
 ```
 
-In your component class: 
+### Component TS
 
 ```js
 @Component({...})
