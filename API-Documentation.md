@@ -24,6 +24,7 @@ Detailed API documentatioin:
 | :------------- |:-------------| 
 | `openDocument(src: string or Uint8Array or PDFSource, startAt?: SimplePDFBookmark): void` | Open a PDF document at the specified bookmark (at the first page by default with 75% zoom) |
 | `openFile(file: File, startAt?: SimplePDFBookmark): void` | Open a PDF document at the specified bookmark (at the first page by default with 75% zoom) |
+| `openUrl(url: string, startAt?: SimplePDFBookmark): void` | Open a PDF document at the specified bookmark (at the first page by default with 75% zoom) |
 | `isDocumentLoaded(): boolean` | Returns whether the PDF document is loaded properly |
 | `getDocumentInformation(): SimpleDocumentInfo[]` | Returns the basic information about the PDF document |
 | `getZoom(): number` | Returns the value of the viewport scale |
