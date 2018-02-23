@@ -57,5 +57,6 @@ Detailed API documentatioin:
 | `resetRotation(): void` | Sets the rotation to the default 0 degree |
 | `turnLeft(): void` | Turns left the document with 90 degree (counterclockwise) |
 | `turnRight(): void` | Turns right the document with 90 degree (clockwise) |
-| `createBookmark(): PDF.PDFPromise<SimplePDFBookmark>` | Creates bookmark object based on the current viewport and page number. The object can be passed to the *navigateToBookmark(...)* method.  |
+| `createBookmark(): Promise<SimplePDFBookmark>` | Creates bookmark object based on the current viewport and page number. The object can be passed to the *navigateToBookmark(...)* method.  |
 | `navigateToBookmark(bookmark: SimplePDFBookmark): void` | Navigates to the specified bookmark |
+| `getPageSnapshot(scale: number = 1): Promise<File>` | Create a snapshot image (PNG) based about the current page |
