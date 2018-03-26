@@ -8,6 +8,7 @@ Detailed API documentatioin:
 | Signature        | Short Description | 
 | :------------- |:-------------| 
 | `src: string or Uint8Array or PDFSource` | Source of the PDF document (Required) |
+| `removePageBorders: boolean` | Page border is displayed or not (Optional) |
 
 ### Output events
 
